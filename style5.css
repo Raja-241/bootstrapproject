@@ -1,0 +1,42 @@
+body{
+    background:white ;
+    margin:80px;
+
+}
+.admission{
+    text-align:center;
+}
+ .admission h1{
+     font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:600;
+  font-style: normal;
+} 
+.first_paragraph{
+    font-size: 20px;
+}
+.first_paragraph h2{
+    font-size: 25px;
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:600;
+  font-style: normal;
+  
+}
+.first_paragraph p{
+  font-family: "Noto Sans Bhaiksuki", sans-serif;
+  /* font-weight: 50; */
+  font-style: normal;
+  font-size: 18px;
+}
+.first_paragraph ol li{
+  font-family: "Noto Sans Bhaiksuki", sans-serif;
+  /* font-weight:100; */
+  font-style: normal;
+  font-size: 18px;
+}
+
+
+
+
+

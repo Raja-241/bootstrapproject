@@ -1,0 +1,63 @@
+body{
+    background-color: white;
+    overflow-x: hidden;
+}
+.arrow{
+    text-align: center;
+}
+.electrical{
+    text-align: center;
+    color:brown;
+}
+.electrical h1{
+     position: center;
+    background: white;
+   
+    box-sizing: border-box;
+    border: 1px black;
+    padding-top: 80px;
+}
+.principal_info{
+    background-color: #F3F3F3;
+    text-align: center;
+}
+.P_area img{
+    background-color: #F3F3F3;
+    text-align: center;
+    
+}
+.flexBox{
+    margin:0px auto;
+    max-width: 550px;
+    width: 500px;
+    gap: 20px;
+    display: flex;
+    background-color: #F3F3F3;
+    align-items: center;
+        font-family: "Noto Sans Syriac Western", sans-serif;
+
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px; 
+     
+}
+.flexBox div img{
+     height: 280px;
+    width: 250px;
+    transform: translate(-14px, -14px);
+
+
+}
+.flexBox .right {
+    text-align: center;
+    line-height:10px;
+}
+.flexBox div h3{
+    font-weight: bold;
+}
+.flexBox .right button{
+    background-color:#1b1b1b;
+    color:white;
+height:40px;
+    padding: 5px 30px;
+    border-radius:8px;
+    border: none;
+}

@@ -1,0 +1,57 @@
+body{
+    margin:0;
+    padding:0;
+    background:white; 
+}
+.toparea{ 
+    background:#B85752;
+    padding:10px 0;
+    text-align:center;
+    color:white;
+}
+.logoarea{ 
+    background:#F2C38B;
+    padding:50px 0;
+    text-align:center;
+}
+.logoarea img{
+    width:110px;
+    
+}
+.logoarea h1{
+    color:#74353F;
+}
+.arrow{
+    text-align:center;
+    margin: 20px 0;
+}
+.arrow h1{
+    float:center;
+}
+.fst_row{
+    width:200px;
+    height:100px;
+    padding:20px;
+}
+.fst_row img{
+    float:left;
+    width: 200px;
+    height:100px;
+    padding:20px;
+    text-align: center;
+}
+.sec_row{
+    float:right;
+    width:200px;
+    height:100px;
+    padding:20px; 
+}
+.thrd_row{
+    width:200px;
+    height:100px;
+    padding:20px;
+}
+.forth_row{
+    height:50px;
+    padding:100px;
+}

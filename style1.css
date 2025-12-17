@@ -1,0 +1,56 @@
+body{
+    margin:0;
+    padding:0;
+    background:white; 
+}
+.toparea{ 
+    background:#B85752;
+    padding:10px 0;
+    text-align:center;
+    color:white;
+}
+.logoarea{ 
+    background:#F2C38B;
+    padding:50px 0;
+    text-align:center;
+}
+.logoarea img{
+    width:110px;
+    
+}
+.logoarea h1{
+    color:#74353F;
+}
+.aboutarea {
+  text-align: center;
+  color: black;
+  margin: 20px 0;
+  
+}
+.aboutarea h1 {
+  text-align: center;
+}
+.about{
+  padding: 20px 50px;
+
+}
+.about p{
+  font-size: px15;
+}
+.design{
+    background:#1C1C1C;
+    padding:20px 0;
+    color:#F1FFF1;
+}
+.design p{
+    color:#F2B65D;
+}
+.design li{
+    color:#D37F54;
+}
+.design ul{
+    list-style:none;
+    padding:0;
+}
+
+

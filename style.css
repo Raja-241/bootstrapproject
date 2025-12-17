@@ -1,0 +1,100 @@
+body{
+    margin:0;
+    padding:0;
+    background:white;
+}
+.toparea{
+    background:#B85752;
+    padding:10px 0;
+    text-align:center;
+    color:white;
+}
+.logoarea{ 
+    background:#F2C38B;
+    padding:50px 0;
+    text-align:center;
+}
+.logoarea img{
+    width:110px;
+    
+}
+.logoarea h1{
+    color:#74353F;
+}
+.principalarea{
+    background:white;
+    padding:60px 0;
+}
+.principalarea img{
+    width:300px;
+}
+.principalarea p {  
+  font-size: 18px;
+  
+} 
+.aluminai{
+  background:url("alumni.jpg") repeat-x; 
+  padding: 50px 0;
+  text-align:center;
+  
+}
+.design{
+    background:#1C1C1C;
+    padding:20px 0;
+    color:#F1FFF1;
+}
+.design p{
+    color:#F2B65D;
+}
+.design li{
+    color:#D37F54;
+}
+.design ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+.box{
+    background:white;
+    width:100%;
+    margin:30px;
+    padding:30px;
+    border:2px solid #C8C9C6;
+    text-align:center;
+}
+.box img{
+    width:100%;
+    transition: all 3s;
+}
+.box:hover img{
+    transform:rotate(360deg);
+}
+.departments{
+    text-align: center;
+  color: black;
+  margin: 20px 0;
+}
+.mbox{
+    background:white;
+    width:100%;
+    margin:30px;
+    padding:20px ;
+    box-shadow: 5px 5px #D8D8D8;
+    text-align:center;
+}
+.mbox img{
+    width:100%;
+
+}
+.milestone{
+    text-align: center;
+  color: black;
+  margin: 20px 0;
+}
+.web{
+    background:white;
+    text-align: center;
+    border:2px solid #C8C9C6;
+}
+
+

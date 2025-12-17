@@ -1,0 +1,54 @@
+body {
+  background-color: white;
+}
+.arrow {
+  text-align: center;
+}
+
+.button {
+  text-align: center;
+  margin: 150px;
+  border-color: brown;
+}
+
+.button h5 {
+  color: red;
+}
+.contact {
+  background: #181818;
+  color: white;
+  padding: 10px 0;
+}
+.contact h4 {
+  border-left: solid 10px white;
+  padding-left: 10px;
+}
+
+.contact ul {
+  list-style: none;
+}
+
+.contact ul li {
+  transition: all 2s;
+}
+
+.contact ul li:hover {
+  transform: translate(10px, 0);
+}
+
+.contact p {
+  color: #f2c38b;
+}
+
+.contact li {
+  color: #f2c38b;
+}
+.designer {
+  padding: 20px;
+  background: #181818;
+  text-align: center;
+  color: #fff;
+}
+.designer p {
+  color: #f2c38b;
+}
